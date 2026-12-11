@@ -13,13 +13,13 @@ jobs:
     runs-on: ubuntu-latest  
     name: Update file index pages
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 
 
       - name: Get dir_names of changed files
         id: changed-files-dir-names
-        uses: tj-actions/changed-files@v35
+        uses: tj-actions/changed-files@v47
         with:
           dir_names: "true"
           dir_names_exclude_root: "true"
